@@ -1,4 +1,3 @@
-# Learning Lia
 Lia is a programming language that is compiled to [Ases]. It's a very low abstraction of the Ases, which is why the language imitates the Assembly syntax. Think Ases like the machine code and Lia like Assembly.
 
 This project is for learning purposes, I promise to make a serious language before my death. :)
