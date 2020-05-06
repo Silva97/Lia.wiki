@@ -76,6 +76,20 @@ add ra, rd
 load ra
 ```
 
+### Variables
+You can import the module `var` to allocate a stack frame in the stack of the Lia and use this space to local variables. Simplest example:
+
+```
+[import "lia", "var"]
+alloc 5
+
+setvar 0, 'x'   # var0 = 'x'
+movvar 1, ra    # var1 = ra
+getvar rb, 1    # rb = var1
+
+free 5
+```
+
 ### Input and Output
 In the Ases the communication is just an input of data and output, don't have files or any other method to access the "external world". Functions in Ases is just instructions `0` .. `9` that do complex operations. The 0 function gets the input and sets the `ss`, and 1 function output the character in `ss` register. You can use these functions in Lia with the `func` instruction:
 
