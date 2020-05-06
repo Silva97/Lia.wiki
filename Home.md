@@ -2,6 +2,29 @@ Lia is a programming language that is compiled to [Ases]. It's a very low abstra
 
 This project is for learning purposes, I promise to make a serious language before my death. :)
 
+## Installation
+You have to install the Lia and the [Ases] in your system, to install Ases:
+```
+$ git clone https://github.com/Silva97/Ases
+$ cd Ases
+$ make
+$ sudo make install
+```
+
+And the Lia is the same way:
+```
+$ git clone https://github.com/Silva97/Lia
+$ cd Lia
+$ make
+$ sudo make install
+```
+
+The simplest usage is:
+```
+$ lia source.lia -o output
+$ ./output
+```
+
 ## Getting Started
 If you want to learn how to program in Lia (why you want it???), here is the place.
 
