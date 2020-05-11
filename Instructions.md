@@ -10,7 +10,7 @@ The `say` instruction expects a sequence of strings that be printed in the outpu
 
 | Escape |   Character     |    ASCII    |
 | :---:  |     :---:       |    :---:    |
-| \\     |       \         |  92 - 0x5c  |
+| \\\    |       \         |  92 - 0x5c  |
 | \n     |    New line     |  10 - 0x0a  |
 | \r     | Carriage return |  13 - 0x0d  |
 | \b     |    Backspace    |   8 - 0x08  |
