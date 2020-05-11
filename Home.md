@@ -25,8 +25,12 @@ $ lia source.lia -o output
 $ ./output
 ```
 
+For see help about usage of the compiler, run `lia -h` in the terminal.
+
 ## Getting Started
 If you want to learn how to program in Lia (why you want it???), here is the place.
+
+First I recommend you to install the syntax highlight of the Lia language, you can see the files in the [syntaxes](https://github.com/Silva97/Lia/tree/master/syntaxes) folder.
 
 ### Registers
 
