@@ -19,7 +19,7 @@ say "Hi " name() "!\n"
 ```
 
 The version without parenthesis is a syntactic sugar to make it more readable.
-The macro body, before the `=`, is a sequence of tokens that be expanded in the exact location where the macro is invoked. You can get some tokens inside the parenthesis and expand it in the body. The possible types is:
+The macro body, after the `=`, is a sequence of tokens that be expanded in the exact location where the macro is invoked. You can get some tokens inside the parenthesis and expand it in the body. The possible types is:
 
 | Type name |       Description      |
 |   :---:   |          :---:         |
