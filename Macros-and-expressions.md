@@ -39,7 +39,7 @@ println("Hello World!")
 ```
 
 Don't get confused because C macros, it's not a sequence of arguments. Macros in Lia is more powerful than it.
-The mentioned tokens are used to specify the type of a named token. Like the example above you, can refer to a named token and its be expanded in the body of the macro.
+The mentioned tokens are used to specify the type of a named token. Like the example above, you can refer to a named token and its be expanded in the body of the macro.
 But you can specify any other token as unnamed token, putting it like a literal character. Simplest example:
 
 ```
