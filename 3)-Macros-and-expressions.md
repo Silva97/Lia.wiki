@@ -95,3 +95,67 @@ iout '\n'
 ```
 
 Redeclaring a macro with the same name but a different sequence of tokens create a variant of the macro.
+
+# Expressions
+Expressions in most programming languages are a builtin recurse, but Lia don't have mathematical operators. Instead, in Lia language an expression is a special macro with _lvalue_.
+
+The special `expr` macro can be used like a expression, the `rc` register is used as the left value of the expression. The simplest example:
+
+```
+[import "lia"]
+[macro expr =
+  set rc, 'X'
+]
+
+out expr()
+iout '\n'
+```
+
+The macro expands to `rc` register and the instructions inside your body are inserted before the evaluation of the macro. The code above is the same as:
+
+```
+[import "lia"]
+
+set rc, 'X'
+out rc
+iout '\n'
+```
+
+But it's not beautiful. You can use only parenthesis without specifying the macro name to use the `expr` macro, it's a syntactic sugar to use the macro. Let's see a basic sum operation:
+
+```
+[import "lia"]
+
+[macro expr(x: number '+' y:number) =
+  set rc, x
+  iadd rc, y
+]
+
+
+mov rd, (50 + 15)
+out rd
+iout '\n'
+```
+
+You can use expressions in any location that expects a register operand. And remember, you can expand macros inside the token list of another macro. It means you can do complex expressions like that:
+
+```
+[import "lia"]
+
+[macro expr(x: number '+' y:number) =
+  set rc, x
+  iadd rc, y
+]
+
+[macro expr(x: number '+' y:reg) =
+  mov rc, y
+  iadd rc, x
+]
+
+
+mov rd, (50 + (10 + 5))
+out rd
+iout '\n'
+```
+
+You don't want to make all basic mathematical operations to writes your program? Don't worry, the `expr` module does it for you.
