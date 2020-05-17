@@ -36,5 +36,5 @@ For registers operands, you can refer to your name using uppercase to gets your 
 
 Refer to an immediate operand gets your value, and refer a string prints it in the output, and refer to a procedure calls it.
 
-Note: Any valid register name in Ases language is an invalid name to an operand.
+Note: Any valid register name in Ases language is an invalid name to an operand.  
 Note 2: Redeclare a command overwrites it.
