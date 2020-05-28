@@ -96,6 +96,13 @@ iout '\n'
 
 Redeclaring a macro with the same name but a different sequence of tokens create a variant of the macro.
 
+# Compiler defined macros
+The list below is macros defined by the compiler.
+
+|     Name      |    Type   |              Value             |
+|     :--:      |    :--:   |              :--:              |
+|    TARGET     |    str    |          Target name           |
+
 # Expressions
 Expressions in most programming languages are a builtin recurse, but Lia don't have mathematical operators. Instead, in Lia language an expression is a special macro with _lvalue_.
 
