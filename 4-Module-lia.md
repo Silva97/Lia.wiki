@@ -132,3 +132,47 @@ endproc
 cl1 double, 5
 mov ra, ss
 ```
+
+# grt/igrt
+`grt  x:r y:r`  
+`igrt x:r y:i`
+
+Compares `x` and `y`, if `x` is greater than `y` sets `ss` register to zero. Otherwise sets to a nonzero value.
+```
+igrt rc, 5
+ifz set rc, 0
+```
+
+### Side-effects:
+- `ra` and `rb`
+- Memory pointed by `dp`
+
+# equ/iequ
+`equ  x:r y:r`  
+`iequ x:r y:i`
+
+Compares `x` and `y`, if `x` is equal `y` sets `ss` register to zero. Otherwise sets to a nonzero value.
+```
+iequ rc, 5
+ifz set rc, 0
+```
+
+### Side-effects:
+- `ra`
+
+# in
+`in x:r`
+
+Reads one character from the input and saves it in `x` register.
+
+# out/iout
+`out  x:r`  
+`iout x:i`
+
+Writes the `x` character to the output.
+
+# exit/iexit
+`exit  x:r`  
+`iexit x:i`
+
+Exits from the program and sets the exit status to the `x` value.
