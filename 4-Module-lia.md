@@ -81,7 +81,7 @@ idiv rc, 5
 - Memory pointed by `dp`
 
 # pow/ipow
-`pow  x:r y:r`
+`pow  x:r y:r`  
 `ipow x:r y:i`
 
 Calculates the exponentiation of the `x` register by the `y` operand.
@@ -115,3 +115,20 @@ whilenz
 ### Side-effects:
 - `rl`
 - Pushes a value to stack
+
+
+# cl1 and cl2
+`cl1 r:p x:i`  
+`cl2 r:p x:i y:i`
+
+The `cl1` calls a procedure and sets the first argument to second operand, and `cl2` sets first and second arguments to the procedure. The arguments are defined to `rc` and `rd` registers, respectively.
+
+```
+proc double
+  imul rc, 2
+  ret rc
+endproc
+
+cl1 double, 5
+mov ra, ss
+```
