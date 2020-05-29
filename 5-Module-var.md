@@ -51,3 +51,73 @@ The commands set the value of a variable to the register (`movvar`) or the immed
 `invar  v:i`
 
 The `outvar` outputs the value of the variable `v` like a character, the `invar` gets the input of one character and saves in the variable.
+
+# addr
+`addr x:r v:i`
+
+Gets the address of the variable `v` and writes in the `x` register. The variables inside the stack frame is ordered from "right" to "left", it's that means the variable `2` is before at memory of the variable `1`.
+
+# getaddr
+`getaddr x:r v:r`
+
+Gets the value at address `v` and saves in the `x` register.
+
+# movaddr and setaddr
+`movaddr v:r x:r`
+`setaddr v:r x:i`
+
+The `movaddr` sets the value at `v` address to `x` register, and `setaddr` do the same thing but `x` is an immediate value.
+
+# readline
+`readline x:r s:i`
+
+Reads a line from the input and writes in the `x` address. Operand `s` is the maximum number of characters to write in the memory.
+
+# puts
+`puts s:r`
+
+Prints a string from address `s` to output.
+
+# Examples
+
+### Using variables
+```
+[import "$/lia", "$/var"]
+
+proc test
+  alloc 1
+
+  setvar 0, 'x'
+  getvar rc, 0
+
+  free 1
+endproc
+
+alloc 1
+setvar 0, '\n'
+
+call test
+
+out rc
+outvar 0
+
+free 1
+```
+
+### Using strings
+```
+[import "$/lia", "$/var"]
+
+alloc 32
+
+addr rd, 31
+
+say "Inserts your name: "
+readline rd, 32
+
+say "Hi "
+puts rd
+say "!\n"
+
+free 32
+```
