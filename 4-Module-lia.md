@@ -1,5 +1,5 @@
 `lia` is the main module of the Lia language, this declares commands to do basic operations.  
-> Some of these commands have side effects modifying the value of the registers `ra`, `rb` and the memory pointed by `dp`.
+> To 'ases' target some of these commands have side effects modifying the value of the registers `ra`, `rb` and the memory pointed by `dp`.
 
 This modules it is inside the target folder, to import it just use `$` character:
 ```
