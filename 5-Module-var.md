@@ -30,7 +30,7 @@ endproc
 The `alloc` command pushes the latest value of the `rk` register, and `free` restores its value. It's not necessary to manually preserve the register to preservers a previous stack frame.
 
 ### Side-effects:
-- `ra`, `rb` and `rk`.
+- `ra` and `rk`.
 
 # getvar
 `getvar x:r v:i`
