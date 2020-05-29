@@ -1,11 +1,16 @@
-This module declares commands to use [ANSI escapes] to sets the color of the prompt and clear the terminal.
+This module declares commands to use [ANSI escapes] to sets the color of the prompt and clear the terminal.  
+This module is inside the target folder. To import:
+
+```
+[import "$/ansi"]
+```
 
 # attr
 `attr x:s`
 
 Sets the attribute of the text to `s` string. The operand `s` will be concatenated as `\x1b[ S m` of the escape.
 ```
-attr "91"   # Sets attribute to bright red
+attr "91"   # Sets foreground attribute to bright red
 ```
 
 # atrdef
