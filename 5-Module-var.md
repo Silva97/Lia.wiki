@@ -8,7 +8,7 @@ The module is inside the target folder, import it using `$`:
 ```
 
 ### Requires
-- `var`
+- `lia`
 
 # alloc and free
 `alloc x:i`  
