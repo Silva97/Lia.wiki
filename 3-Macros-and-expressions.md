@@ -165,4 +165,6 @@ out rd
 iout '\n'
 ```
 
-You don't want to make all basic mathematical operations to writes your program? Don't worry, the `expr` module does it for you.
+You don't want to make all basic mathematical operations to writes your program? Don't worry, the [expr] module does it for you.
+
+[expr]: https://github.com/Silva97/Lia/wiki/8-Module-expr
