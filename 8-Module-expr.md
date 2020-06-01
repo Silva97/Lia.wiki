@@ -102,9 +102,9 @@ iout '\n'
 # Observation
 Different of conventional high-level languages, Lia's expressions are not a really interpreted expression but otherwise, it's a special macro with _lvalue_. It's mean the Lia don't have operators in the expressions but a matched sequence of tokens. For example, `++` is not really an operator but a sequence of two tokens `+`.
 
-Then `(rc++)` is the same as `(rc +   +)`, because it's just two tokens. And if it is a matched sequence of tokens, you must use an pre-defined variant. So you can't do something like `(1 + 2 + 3)` because this module doesn't declare this variant.
+Then `(rc++)` is the same as `(rc +   +)`, because it's just two tokens. And if it is a matched sequence of tokens, you must use a pre-defined variant. So you can't do something like `(1 + 2 + 3)` because this module doesn't declare this variant.
 
-But if you won't do it, you can declare a variant like:
+But if you want to do that, you can declare a variant like:
 ```
 [macro expr(n1: number '+' n2: number '+' n3: number) =
   # Do something...
