@@ -100,6 +100,8 @@ call example
 
 You can declare procedures in any part of the code, all the procedures are processed before the rest of the code. It means you can use a procedure before your declaration.
 
+> Note: At end of the procedures has a implicit `ret 0` instruction.
+
 ## ret
 ```
 ret
